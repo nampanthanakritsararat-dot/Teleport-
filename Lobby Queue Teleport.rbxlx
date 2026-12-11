@@ -1,0 +1,1049 @@
+<roblox xmlns:xmime="http://www.w3.org/2005/05/xmlmime" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.roblox.com/roblox.xsd" version="4">
+<Item class="Workspace" referent="RBX45"><Properties><string name="Name">Workspace</string></Properties>
+<Item class="Folder" referent="RBX6"><Properties><string name="Name">Lobby</string></Properties><Item class="Part" referent="RBX0"><Properties>
+<string name="Name">LobbyFloor</string>
+<bool name="Anchored">true</bool>
+<bool name="CanCollide">true</bool>
+<float name="Transparency">0</float>
+<token name="Material">816</token>
+<Color3uint8 name="Color3uint8">4280164392</Color3uint8>
+<Vector3 name="size"><X>160</X><Y>2</Y><Z>160</Z></Vector3>
+<CoordinateFrame name="CFrame"><X>0</X><Y>-1</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+
+</Properties></Item><Item class="SpawnLocation" referent="RBX1"><Properties>
+<string name="Name">LobbySpawn</string>
+<bool name="Anchored">true</bool>
+<bool name="CanCollide">true</bool>
+<float name="Transparency">0.6</float>
+<token name="Material">256</token>
+<Color3uint8 name="Color3uint8">4294967295</Color3uint8>
+<Vector3 name="size"><X>8</X><Y>1</Y><Z>8</Z></Vector3>
+<CoordinateFrame name="CFrame"><X>0</X><Y>0.5</Y><Z>45</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+<bool name="Neutral">true</bool><bool name="AllowTeamChangeOnTouch">false</bool><int name="Duration">0</int>
+</Properties></Item><Item class="Part" referent="RBX2"><Properties>
+<string name="Name">WallN</string>
+<bool name="Anchored">true</bool>
+<bool name="CanCollide">true</bool>
+<float name="Transparency">0</float>
+<token name="Material">848</token>
+<Color3uint8 name="Color3uint8">4282791730</Color3uint8>
+<Vector3 name="size"><X>160</X><Y>20</Y><Z>2</Z></Vector3>
+<CoordinateFrame name="CFrame"><X>0</X><Y>10</Y><Z>-80</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+
+</Properties></Item><Item class="Part" referent="RBX3"><Properties>
+<string name="Name">WallS</string>
+<bool name="Anchored">true</bool>
+<bool name="CanCollide">true</bool>
+<float name="Transparency">0</float>
+<token name="Material">848</token>
+<Color3uint8 name="Color3uint8">4282791730</Color3uint8>
+<Vector3 name="size"><X>160</X><Y>20</Y><Z>2</Z></Vector3>
+<CoordinateFrame name="CFrame"><X>0</X><Y>10</Y><Z>80</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+
+</Properties></Item><Item class="Part" referent="RBX4"><Properties>
+<string name="Name">WallE</string>
+<bool name="Anchored">true</bool>
+<bool name="CanCollide">true</bool>
+<float name="Transparency">0</float>
+<token name="Material">848</token>
+<Color3uint8 name="Color3uint8">4282791730</Color3uint8>
+<Vector3 name="size"><X>2</X><Y>20</Y><Z>160</Z></Vector3>
+<CoordinateFrame name="CFrame"><X>80</X><Y>10</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+
+</Properties></Item><Item class="Part" referent="RBX5"><Properties>
+<string name="Name">WallW</string>
+<bool name="Anchored">true</bool>
+<bool name="CanCollide">true</bool>
+<float name="Transparency">0</float>
+<token name="Material">848</token>
+<Color3uint8 name="Color3uint8">4282791730</Color3uint8>
+<Vector3 name="size"><X>2</X><Y>20</Y><Z>160</Z></Vector3>
+<CoordinateFrame name="CFrame"><X>-80</X><Y>10</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+
+</Properties></Item></Item>
+<Item class="Folder" referent="RBX25"><Properties><string name="Name">QueuePads</string></Properties><Item class="Folder" referent="RBX12"><Properties><string name="Name">Pad1</string></Properties><Item class="Part" referent="RBX7"><Properties>
+<string name="Name">Zone</string>
+<bool name="Anchored">true</bool>
+<bool name="CanCollide">true</bool>
+<float name="Transparency">0</float>
+<token name="Material">272</token>
+<Color3uint8 name="Color3uint8">4279111702</Color3uint8>
+<Vector3 name="size"><X>20</X><Y>1</Y><Z>20</Z></Vector3>
+<CoordinateFrame name="CFrame"><X>-30</X><Y>0.5</Y><Z>-30</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+
+</Properties></Item><Item class="Part" referent="RBX8"><Properties>
+<string name="Name">EdgeN</string>
+<bool name="Anchored">true</bool>
+<bool name="CanCollide">false</bool>
+<float name="Transparency">0</float>
+<token name="Material">288</token>
+<Color3uint8 name="Color3uint8">4294967295</Color3uint8>
+<Vector3 name="size"><X>20</X><Y>0.2</Y><Z>1.2</Z></Vector3>
+<CoordinateFrame name="CFrame"><X>-30</X><Y>1.1</Y><Z>-39.4</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+
+</Properties></Item><Item class="Part" referent="RBX9"><Properties>
+<string name="Name">EdgeS</string>
+<bool name="Anchored">true</bool>
+<bool name="CanCollide">false</bool>
+<float name="Transparency">0</float>
+<token name="Material">288</token>
+<Color3uint8 name="Color3uint8">4294967295</Color3uint8>
+<Vector3 name="size"><X>20</X><Y>0.2</Y><Z>1.2</Z></Vector3>
+<CoordinateFrame name="CFrame"><X>-30</X><Y>1.1</Y><Z>-20.6</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+
+</Properties></Item><Item class="Part" referent="RBX10"><Properties>
+<string name="Name">EdgeW</string>
+<bool name="Anchored">true</bool>
+<bool name="CanCollide">false</bool>
+<float name="Transparency">0</float>
+<token name="Material">288</token>
+<Color3uint8 name="Color3uint8">4294967295</Color3uint8>
+<Vector3 name="size"><X>1.2</X><Y>0.2</Y><Z>17.6</Z></Vector3>
+<CoordinateFrame name="CFrame"><X>-39.4</X><Y>1.1</Y><Z>-30</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+
+</Properties></Item><Item class="Part" referent="RBX11"><Properties>
+<string name="Name">EdgeE</string>
+<bool name="Anchored">true</bool>
+<bool name="CanCollide">false</bool>
+<float name="Transparency">0</float>
+<token name="Material">288</token>
+<Color3uint8 name="Color3uint8">4294967295</Color3uint8>
+<Vector3 name="size"><X>1.2</X><Y>0.2</Y><Z>17.6</Z></Vector3>
+<CoordinateFrame name="CFrame"><X>-20.6</X><Y>1.1</Y><Z>-30</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+
+</Properties></Item></Item><Item class="Folder" referent="RBX18"><Properties><string name="Name">Pad2</string></Properties><Item class="Part" referent="RBX13"><Properties>
+<string name="Name">Zone</string>
+<bool name="Anchored">true</bool>
+<bool name="CanCollide">true</bool>
+<float name="Transparency">0</float>
+<token name="Material">272</token>
+<Color3uint8 name="Color3uint8">4279111702</Color3uint8>
+<Vector3 name="size"><X>20</X><Y>1</Y><Z>20</Z></Vector3>
+<CoordinateFrame name="CFrame"><X>0</X><Y>0.5</Y><Z>-30</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+
+</Properties></Item><Item class="Part" referent="RBX14"><Properties>
+<string name="Name">EdgeN</string>
+<bool name="Anchored">true</bool>
+<bool name="CanCollide">false</bool>
+<float name="Transparency">0</float>
+<token name="Material">288</token>
+<Color3uint8 name="Color3uint8">4294967295</Color3uint8>
+<Vector3 name="size"><X>20</X><Y>0.2</Y><Z>1.2</Z></Vector3>
+<CoordinateFrame name="CFrame"><X>0</X><Y>1.1</Y><Z>-39.4</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+
+</Properties></Item><Item class="Part" referent="RBX15"><Properties>
+<string name="Name">EdgeS</string>
+<bool name="Anchored">true</bool>
+<bool name="CanCollide">false</bool>
+<float name="Transparency">0</float>
+<token name="Material">288</token>
+<Color3uint8 name="Color3uint8">4294967295</Color3uint8>
+<Vector3 name="size"><X>20</X><Y>0.2</Y><Z>1.2</Z></Vector3>
+<CoordinateFrame name="CFrame"><X>0</X><Y>1.1</Y><Z>-20.6</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+
+</Properties></Item><Item class="Part" referent="RBX16"><Properties>
+<string name="Name">EdgeW</string>
+<bool name="Anchored">true</bool>
+<bool name="CanCollide">false</bool>
+<float name="Transparency">0</float>
+<token name="Material">288</token>
+<Color3uint8 name="Color3uint8">4294967295</Color3uint8>
+<Vector3 name="size"><X>1.2</X><Y>0.2</Y><Z>17.6</Z></Vector3>
+<CoordinateFrame name="CFrame"><X>-9.4</X><Y>1.1</Y><Z>-30</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+
+</Properties></Item><Item class="Part" referent="RBX17"><Properties>
+<string name="Name">EdgeE</string>
+<bool name="Anchored">true</bool>
+<bool name="CanCollide">false</bool>
+<float name="Transparency">0</float>
+<token name="Material">288</token>
+<Color3uint8 name="Color3uint8">4294967295</Color3uint8>
+<Vector3 name="size"><X>1.2</X><Y>0.2</Y><Z>17.6</Z></Vector3>
+<CoordinateFrame name="CFrame"><X>9.4</X><Y>1.1</Y><Z>-30</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+
+</Properties></Item></Item><Item class="Folder" referent="RBX24"><Properties><string name="Name">Pad3</string></Properties><Item class="Part" referent="RBX19"><Properties>
+<string name="Name">Zone</string>
+<bool name="Anchored">true</bool>
+<bool name="CanCollide">true</bool>
+<float name="Transparency">0</float>
+<token name="Material">272</token>
+<Color3uint8 name="Color3uint8">4279111702</Color3uint8>
+<Vector3 name="size"><X>20</X><Y>1</Y><Z>20</Z></Vector3>
+<CoordinateFrame name="CFrame"><X>30</X><Y>0.5</Y><Z>-30</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+
+</Properties></Item><Item class="Part" referent="RBX20"><Properties>
+<string name="Name">EdgeN</string>
+<bool name="Anchored">true</bool>
+<bool name="CanCollide">false</bool>
+<float name="Transparency">0</float>
+<token name="Material">288</token>
+<Color3uint8 name="Color3uint8">4294967295</Color3uint8>
+<Vector3 name="size"><X>20</X><Y>0.2</Y><Z>1.2</Z></Vector3>
+<CoordinateFrame name="CFrame"><X>30</X><Y>1.1</Y><Z>-39.4</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+
+</Properties></Item><Item class="Part" referent="RBX21"><Properties>
+<string name="Name">EdgeS</string>
+<bool name="Anchored">true</bool>
+<bool name="CanCollide">false</bool>
+<float name="Transparency">0</float>
+<token name="Material">288</token>
+<Color3uint8 name="Color3uint8">4294967295</Color3uint8>
+<Vector3 name="size"><X>20</X><Y>0.2</Y><Z>1.2</Z></Vector3>
+<CoordinateFrame name="CFrame"><X>30</X><Y>1.1</Y><Z>-20.6</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+
+</Properties></Item><Item class="Part" referent="RBX22"><Properties>
+<string name="Name">EdgeW</string>
+<bool name="Anchored">true</bool>
+<bool name="CanCollide">false</bool>
+<float name="Transparency">0</float>
+<token name="Material">288</token>
+<Color3uint8 name="Color3uint8">4294967295</Color3uint8>
+<Vector3 name="size"><X>1.2</X><Y>0.2</Y><Z>17.6</Z></Vector3>
+<CoordinateFrame name="CFrame"><X>20.6</X><Y>1.1</Y><Z>-30</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+
+</Properties></Item><Item class="Part" referent="RBX23"><Properties>
+<string name="Name">EdgeE</string>
+<bool name="Anchored">true</bool>
+<bool name="CanCollide">false</bool>
+<float name="Transparency">0</float>
+<token name="Material">288</token>
+<Color3uint8 name="Color3uint8">4294967295</Color3uint8>
+<Vector3 name="size"><X>1.2</X><Y>0.2</Y><Z>17.6</Z></Vector3>
+<CoordinateFrame name="CFrame"><X>39.4</X><Y>1.1</Y><Z>-30</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+
+</Properties></Item></Item></Item>
+<Item class="Folder" referent="RBX40"><Properties><string name="Name">Map2</string></Properties><Item class="Part" referent="RBX31"><Properties>
+<string name="Name">MapFloor</string>
+<bool name="Anchored">true</bool>
+<bool name="CanCollide">true</bool>
+<float name="Transparency">0</float>
+<token name="Material">816</token>
+<Color3uint8 name="Color3uint8">4284106400</Color3uint8>
+<Vector3 name="size"><X>200</X><Y>2</Y><Z>200</Z></Vector3>
+<CoordinateFrame name="CFrame"><X>1000</X><Y>-1</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+
+</Properties></Item><Item class="Folder" referent="RBX30"><Properties><string name="Name">Spawns</string></Properties><Item class="Part" referent="RBX26"><Properties>
+<string name="Name">Spawn1</string>
+<bool name="Anchored">true</bool>
+<bool name="CanCollide">false</bool>
+<float name="Transparency">1</float>
+<token name="Material">256</token>
+<Color3uint8 name="Color3uint8">4294967295</Color3uint8>
+<Vector3 name="size"><X>6</X><Y>1</Y><Z>6</Z></Vector3>
+<CoordinateFrame name="CFrame"><X>988</X><Y>1.5</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+
+</Properties></Item><Item class="Part" referent="RBX27"><Properties>
+<string name="Name">Spawn2</string>
+<bool name="Anchored">true</bool>
+<bool name="CanCollide">false</bool>
+<float name="Transparency">1</float>
+<token name="Material">256</token>
+<Color3uint8 name="Color3uint8">4294967295</Color3uint8>
+<Vector3 name="size"><X>6</X><Y>1</Y><Z>6</Z></Vector3>
+<CoordinateFrame name="CFrame"><X>996</X><Y>1.5</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+
+</Properties></Item><Item class="Part" referent="RBX28"><Properties>
+<string name="Name">Spawn3</string>
+<bool name="Anchored">true</bool>
+<bool name="CanCollide">false</bool>
+<float name="Transparency">1</float>
+<token name="Material">256</token>
+<Color3uint8 name="Color3uint8">4294967295</Color3uint8>
+<Vector3 name="size"><X>6</X><Y>1</Y><Z>6</Z></Vector3>
+<CoordinateFrame name="CFrame"><X>1004</X><Y>1.5</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+
+</Properties></Item><Item class="Part" referent="RBX29"><Properties>
+<string name="Name">Spawn4</string>
+<bool name="Anchored">true</bool>
+<bool name="CanCollide">false</bool>
+<float name="Transparency">1</float>
+<token name="Material">256</token>
+<Color3uint8 name="Color3uint8">4294967295</Color3uint8>
+<Vector3 name="size"><X>6</X><Y>1</Y><Z>6</Z></Vector3>
+<CoordinateFrame name="CFrame"><X>1012</X><Y>1.5</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+
+</Properties></Item></Item><Item class="Part" referent="RBX32"><Properties>
+<string name="Name">Plat1</string>
+<bool name="Anchored">true</bool>
+<bool name="CanCollide">true</bool>
+<float name="Transparency">0</float>
+<token name="Material">272</token>
+<Color3uint8 name="Color3uint8">4294932560</Color3uint8>
+<Vector3 name="size"><X>16</X><Y>2</Y><Z>16</Z></Vector3>
+<CoordinateFrame name="CFrame"><X>970</X><Y>4</Y><Z>-30</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+
+</Properties></Item><Item class="Part" referent="RBX33"><Properties>
+<string name="Name">Plat2</string>
+<bool name="Anchored">true</bool>
+<bool name="CanCollide">true</bool>
+<float name="Transparency">0</float>
+<token name="Material">272</token>
+<Color3uint8 name="Color3uint8">4283484415</Color3uint8>
+<Vector3 name="size"><X>16</X><Y>2</Y><Z>16</Z></Vector3>
+<CoordinateFrame name="CFrame"><X>1000</X><Y>8</Y><Z>-50</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+
+</Properties></Item><Item class="Part" referent="RBX34"><Properties>
+<string name="Name">Plat3</string>
+<bool name="Anchored">true</bool>
+<bool name="CanCollide">true</bool>
+<float name="Transparency">0</float>
+<token name="Material">272</token>
+<Color3uint8 name="Color3uint8">4294960730</Color3uint8>
+<Vector3 name="size"><X>16</X><Y>2</Y><Z>16</Z></Vector3>
+<CoordinateFrame name="CFrame"><X>1030</X><Y>12</Y><Z>-30</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+
+</Properties></Item><Item class="Part" referent="RBX35"><Properties>
+<string name="Name">ReturnPad</string>
+<bool name="Anchored">true</bool>
+<bool name="CanCollide">true</bool>
+<float name="Transparency">0</float>
+<token name="Material">288</token>
+<Color3uint8 name="Color3uint8">4282178670</Color3uint8>
+<Vector3 name="size"><X>16</X><Y>1</Y><Z>16</Z></Vector3>
+<CoordinateFrame name="CFrame"><X>1000</X><Y>0.6</Y><Z>70</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+
+</Properties></Item><Item class="Part" referent="RBX36"><Properties>
+<string name="Name">WallN</string>
+<bool name="Anchored">true</bool>
+<bool name="CanCollide">true</bool>
+<float name="Transparency">0</float>
+<token name="Material">816</token>
+<Color3uint8 name="Color3uint8">4281477210</Color3uint8>
+<Vector3 name="size"><X>200</X><Y>20</Y><Z>2</Z></Vector3>
+<CoordinateFrame name="CFrame"><X>1000</X><Y>10</Y><Z>-100</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+
+</Properties></Item><Item class="Part" referent="RBX37"><Properties>
+<string name="Name">WallS</string>
+<bool name="Anchored">true</bool>
+<bool name="CanCollide">true</bool>
+<float name="Transparency">0</float>
+<token name="Material">816</token>
+<Color3uint8 name="Color3uint8">4281477210</Color3uint8>
+<Vector3 name="size"><X>200</X><Y>20</Y><Z>2</Z></Vector3>
+<CoordinateFrame name="CFrame"><X>1000</X><Y>10</Y><Z>100</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+
+</Properties></Item><Item class="Part" referent="RBX38"><Properties>
+<string name="Name">WallE</string>
+<bool name="Anchored">true</bool>
+<bool name="CanCollide">true</bool>
+<float name="Transparency">0</float>
+<token name="Material">816</token>
+<Color3uint8 name="Color3uint8">4281477210</Color3uint8>
+<Vector3 name="size"><X>2</X><Y>20</Y><Z>200</Z></Vector3>
+<CoordinateFrame name="CFrame"><X>1100</X><Y>10</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+
+</Properties></Item><Item class="Part" referent="RBX39"><Properties>
+<string name="Name">WallW</string>
+<bool name="Anchored">true</bool>
+<bool name="CanCollide">true</bool>
+<float name="Transparency">0</float>
+<token name="Material">816</token>
+<Color3uint8 name="Color3uint8">4281477210</Color3uint8>
+<Vector3 name="size"><X>2</X><Y>20</Y><Z>200</Z></Vector3>
+<CoordinateFrame name="CFrame"><X>900</X><Y>10</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+
+</Properties></Item></Item>
+</Item>
+<Item class="Lighting" referent="RBX41"><Properties>
+<string name="Name">Lighting</string>
+<float name="ClockTime">0</float>
+<float name="Brightness">1.5</float>
+<Color3 name="Ambient"><R>0.3</R><G>0.3</G><B>0.38</B></Color3>
+<Color3 name="OutdoorAmbient"><R>0.3</R><G>0.3</G><B>0.38</B></Color3>
+</Properties></Item>
+<Item class="ServerScriptService" referent="RBX46"><Properties><string name="Name">ServerScriptService</string></Properties>
+<Item class="Script" referent="RBX47"><Properties>
+<string name="Name">QueueServer</string>
+<ProtectedString name="Source"><![CDATA[-- ระบบคิววงสี่เหลี่ยมในล็อบบี้
+-- เหยียบวง -> สร้างปาร์ตี้ -> ปาร์ตี้เต็ม -> นับถอยหลัง -> วาร์ปไปอีกแมพ
+local Players = game:GetService("Players")
+local TeleportService = game:GetService("TeleportService")
+local ReplicatedStorage = game:GetService("ReplicatedStorage")
+
+-- ===== ตั้งค่า =====
+local COUNTDOWN = 10        -- วินาทีนับถอยหลัง (เริ่มนับเมื่อปาร์ตี้เต็ม)
+local MAX_PARTY = 4         -- ขนาดปาร์ตี้สูงสุด
+local TARGET_PLACE_ID = 0   -- 0 = วาร์ปไป Map2 ในเกมเดียวกัน / ใส่ PlaceId = วาร์ปไปเพลสอื่น (ต้องเผยแพร่เกมก่อน)
+-- ===================
+
+local remote = Instance.new("RemoteEvent")
+remote.Name = "QueueEvent"
+remote.Parent = ReplicatedStorage
+
+local lobby = workspace:WaitForChild("Lobby")
+local padFolder = workspace:WaitForChild("QueuePads")
+local map2 = workspace:WaitForChild("Map2")
+local lobbySpawn = lobby:WaitForChild("LobbySpawn")
+local mapSpawns = map2:WaitForChild("Spawns"):GetChildren()
+local returnPad = map2:WaitForChild("ReturnPad")
+
+local pads = {}
+local partyOf = {}   -- [Player] = pad
+local prompted = {}  -- เด้งหน้าต่างสร้างปาร์ตี้ให้แล้ว
+local blocked = {}   -- กดออกจากปาร์ตี้แล้ว ห้ามเข้าซ้ำจนกว่าจะเดินออกจากวง
+local inMap = {}     -- ผู้เล่นที่อยู่ Map2
+local noticeAt = {}
+
+local function getRoot(p)
+	local char = p.Character
+	if not char then
+		return nil
+	end
+	local hum = char:FindFirstChildOfClass("Humanoid")
+	local hrp = char:FindFirstChild("HumanoidRootPart")
+	if hum and hrp and hum.Health > 0 then
+		return hrp
+	end
+	return nil
+end
+
+local function isInside(zone, hrp)
+	local rel = zone.CFrame:PointToObjectSpace(hrp.Position)
+	local half = zone.Size / 2
+	return math.abs(rel.X) <= half.X and math.abs(rel.Z) <= half.Z and rel.Y > -2 and rel.Y < 9
+end
+
+local function notice(p, msg)
+	local now = os.clock()
+	if noticeAt[p] and now < noticeAt[p] then
+		return
+	end
+	noticeAt[p] = now + 3
+	remote:FireClient(p, "Notice", msg)
+end
+
+local function moveTo(p, part, lift)
+	local hrp = getRoot(p)
+	if hrp then
+		hrp.CFrame = part.CFrame + Vector3.new(0, lift, 0)
+	end
+end
+
+local function newLabel(parent, size, pos)
+	local l = Instance.new("TextLabel")
+	l.BackgroundTransparency = 1
+	l.Size = size
+	l.Position = pos
+	l.Font = Enum.Font.GothamBold
+	l.TextScaled = true
+	l.TextColor3 = Color3.new(1, 1, 1)
+	l.TextStrokeTransparency = 0
+	l.Text = ""
+	l.Parent = parent
+	return l
+end
+
+-- ป้ายเหนือวงแต่ละวง
+for _, folder in ipairs(padFolder:GetChildren()) do
+	local zone = folder:FindFirstChild("Zone")
+	if zone then
+		local gui = Instance.new("BillboardGui")
+		gui.Name = "Info"
+		gui.Size = UDim2.fromOffset(260, 110)
+		gui.StudsOffset = Vector3.new(0, 7, 0)
+		gui.MaxDistance = 140
+		gui.Parent = zone
+		local count = newLabel(gui, UDim2.new(1, 0, 0.6, 0), UDim2.new(0, 0, 0, 0))
+		local sub = newLabel(gui, UDim2.new(1, 0, 0.4, 0), UDim2.new(0, 0, 0.6, 0))
+		table.insert(pads, {
+			zone = zone,
+			count = count,
+			sub = sub,
+			state = "idle", -- idle / open / countdown / teleporting
+			owner = nil,
+			members = {},
+			size = 0,
+			remaining = 0,
+			lastTick = 0,
+			friendsOnly = false,
+			friendCache = {},
+		})
+	end
+end
+
+local function refreshPad(pad)
+	local n = #pad.members
+	if pad.state == "idle" then
+		pad.count.Text = "0/" .. MAX_PARTY
+		pad.sub.Text = "ยืนในวงเพื่อสร้างปาร์ตี้"
+	elseif pad.state == "open" then
+		pad.count.Text = n .. "/" .. pad.size
+		pad.sub.Text = pad.friendsOnly and "รอเพื่อน..." or "รอผู้เล่น..."
+	elseif pad.state == "countdown" then
+		pad.count.Text = n .. "/" .. pad.size
+		pad.sub.Text = pad.remaining .. " วินาที"
+	else
+		pad.count.Text = n .. "/" .. pad.size
+		pad.sub.Text = "กำลังวาร์ป..."
+	end
+	for _, m in ipairs(pad.members) do
+		if m.Parent == Players then
+			remote:FireClient(m, "State", {
+				count = n,
+				size = pad.size,
+				secs = pad.remaining,
+				status = pad.state,
+			})
+		end
+	end
+end
+
+local function resetPad(pad)
+	pad.state = "idle"
+	pad.owner = nil
+	pad.members = {}
+	pad.size = 0
+	pad.remaining = 0
+	pad.friendsOnly = false
+	pad.friendCache = {}
+	refreshPad(pad)
+end
+
+local function leaveParty(p)
+	local pad = partyOf[p]
+	if not pad or pad.state == "teleporting" then
+		return
+	end
+	partyOf[p] = nil
+	local idx = table.find(pad.members, p)
+	if idx then
+		table.remove(pad.members, idx)
+	end
+	if p.Parent == Players then
+		remote:FireClient(p, "State", nil)
+	end
+	if #pad.members == 0 then
+		resetPad(pad)
+		return
+	end
+	if pad.owner == p then
+		pad.owner = pad.members[1]
+		pad.friendCache = {}
+	end
+	if pad.state == "countdown" then
+		pad.state = "open"
+		pad.remaining = 0
+	end
+	refreshPad(pad)
+end
+
+local function joinParty(pad, p)
+	table.insert(pad.members, p)
+	partyOf[p] = pad
+	prompted[p] = true
+	if pad.state == "open" and #pad.members >= pad.size then
+		pad.state = "countdown"
+		pad.remaining = COUNTDOWN
+		pad.lastTick = os.clock()
+	end
+	refreshPad(pad)
+end
+
+local function findInsidePad(p)
+	local hrp = getRoot(p)
+	if not hrp then
+		return nil
+	end
+	for _, pad in ipairs(pads) do
+		if isInside(pad.zone, hrp) then
+			return pad
+		end
+	end
+	return nil
+end
+
+local function createParty(p, size, friendsOnly)
+	if typeof(size) ~= "number" or partyOf[p] or inMap[p] then
+		return
+	end
+	size = math.clamp(math.floor(size), 1, MAX_PARTY)
+	local pad = findInsidePad(p)
+	if not pad or pad.state ~= "idle" then
+		notice(p, "วงนี้ถูกใช้งานอยู่")
+		return
+	end
+	pad.state = "open"
+	pad.owner = p
+	pad.size = size
+	pad.friendsOnly = (friendsOnly == true)
+	pad.members = {}
+	pad.friendCache = {}
+	joinParty(pad, p)
+end
+
+local function canJoin(pad, p)
+	if not pad.friendsOnly or not pad.owner then
+		return true
+	end
+	local cached = pad.friendCache[p.UserId]
+	if cached ~= nil then
+		return cached
+	end
+	local ok, res = pcall(function()
+		return p:IsFriendsWith(pad.owner.UserId)
+	end)
+	local result = (ok and res == true)
+	pad.friendCache[p.UserId] = result
+	return result
+end
+
+local function teleportParty(pad)
+	pad.state = "teleporting"
+	refreshPad(pad)
+	local group = {}
+	for _, m in ipairs(pad.members) do
+		table.insert(group, m)
+		if m.Parent == Players then
+			remote:FireClient(m, "Teleporting")
+		end
+	end
+	task.spawn(function()
+		task.wait(1.2)
+		local present = {}
+		for _, m in ipairs(group) do
+			if m.Parent == Players then
+				table.insert(present, m)
+			end
+		end
+		local ok = true
+		if TARGET_PLACE_ID ~= 0 then
+			ok = pcall(function()
+				local opts = Instance.new("TeleportOptions")
+				opts.ReservedServerAccessCode = TeleportService:ReserveServer(TARGET_PLACE_ID)
+				TeleportService:TeleportAsync(TARGET_PLACE_ID, present, opts)
+			end)
+		else
+			for i, m in ipairs(present) do
+				inMap[m] = true
+				moveTo(m, mapSpawns[((i - 1) % #mapSpawns) + 1], 4)
+			end
+		end
+		for _, m in ipairs(group) do
+			partyOf[m] = nil
+			if m.Parent == Players then
+				remote:FireClient(m, "State", nil)
+				remote:FireClient(m, ok and "Arrived" or "Failed")
+			end
+		end
+		resetPad(pad)
+	end)
+end
+
+remote.OnServerEvent:Connect(function(p, action, a, b)
+	if action == "Create" then
+		createParty(p, a, b)
+	elseif action == "Leave" then
+		if partyOf[p] and partyOf[p].state ~= "teleporting" then
+			blocked[p] = true
+			leaveParty(p)
+		end
+	end
+end)
+
+-- ปุ่มกลับล็อบบี้ใน Map2
+local backCooldown = {}
+returnPad.Touched:Connect(function(hit)
+	local p = Players:GetPlayerFromCharacter(hit.Parent)
+	if p and inMap[p] and not backCooldown[p] then
+		backCooldown[p] = true
+		inMap[p] = nil
+		moveTo(p, lobbySpawn, 4)
+		task.delay(2, function()
+			backCooldown[p] = nil
+		end)
+	end
+end)
+
+-- เกิดใหม่ตอนอยู่ Map2 ให้กลับจุดเกิดของ Map2
+local function hookPlayer(p)
+	p.CharacterAdded:Connect(function(char)
+		char:WaitForChild("HumanoidRootPart")
+		task.wait(0.3)
+		if inMap[p] then
+			moveTo(p, mapSpawns[math.random(1, #mapSpawns)], 4)
+		end
+	end)
+end
+Players.PlayerAdded:Connect(hookPlayer)
+for _, p in ipairs(Players:GetPlayers()) do
+	hookPlayer(p)
+end
+
+Players.PlayerRemoving:Connect(function(p)
+	leaveParty(p)
+	prompted[p] = nil
+	blocked[p] = nil
+	inMap[p] = nil
+	noticeAt[p] = nil
+	backCooldown[p] = nil
+end)
+
+for _, pad in ipairs(pads) do
+	refreshPad(pad)
+end
+
+-- ลูปหลัก
+while true do
+	task.wait(0.2)
+
+	-- 1) ใครยืนอยู่ในวงไหน
+	local insideOf = {}
+	for _, p in ipairs(Players:GetPlayers()) do
+		local hrp = getRoot(p)
+		if hrp and not inMap[p] then
+			for _, pad in ipairs(pads) do
+				if isInside(pad.zone, hrp) then
+					insideOf[p] = pad
+					break
+				end
+			end
+		end
+	end
+
+	-- 2) สมาชิกที่เดินออกจากวง หรือตาย = ออกจากปาร์ตี้
+	local leaving = {}
+	for p, pad in pairs(partyOf) do
+		if pad.state ~= "teleporting" and insideOf[p] ~= pad then
+			table.insert(leaving, p)
+		end
+	end
+	for _, p in ipairs(leaving) do
+		leaveParty(p)
+	end
+
+	-- 3) คนที่ยืนในวงแต่ยังไม่มีปาร์ตี้
+	for _, p in ipairs(Players:GetPlayers()) do
+		local pad = insideOf[p]
+		if not pad then
+			blocked[p] = nil
+			if prompted[p] and not partyOf[p] then
+				prompted[p] = nil
+				remote:FireClient(p, "HidePrompt")
+			end
+		elseif not partyOf[p] and not blocked[p] then
+			if pad.state == "idle" then
+				if not prompted[p] then
+					prompted[p] = true
+					remote:FireClient(p, "Prompt")
+				end
+			elseif pad.state == "open" then
+				if #pad.members >= pad.size then
+					notice(p, "ปาร์ตี้เต็มแล้ว")
+				elseif canJoin(pad, p) then
+					joinParty(pad, p)
+				else
+					notice(p, "ปาร์ตี้นี้เฉพาะเพื่อน")
+				end
+			else
+				notice(p, "วงนี้กำลังจะวาร์ป")
+			end
+		end
+	end
+
+	-- 4) นับถอยหลัง
+	local now = os.clock()
+	for _, pad in ipairs(pads) do
+		if pad.state == "countdown" and now - pad.lastTick >= 1 then
+			pad.lastTick = pad.lastTick + 1
+			pad.remaining = pad.remaining - 1
+			if pad.remaining <= 0 then
+				teleportParty(pad)
+			else
+				refreshPad(pad)
+			end
+		end
+	end
+end
+]]></ProtectedString>
+</Properties></Item>
+</Item>
+<Item class="StarterPlayer" referent="RBX42"><Properties><string name="Name">StarterPlayer</string></Properties>
+<Item class="StarterPlayerScripts" referent="RBX43"><Properties><string name="Name">StarterPlayerScripts</string></Properties>
+<Item class="LocalScript" referent="RBX44"><Properties>
+<string name="Name">QueueClient</string>
+<ProtectedString name="Source"><![CDATA[-- UI ฝั่งผู้เล่น: หน้าต่างสร้างปาร์ตี้ / สถานะ / ปุ่มออก / จอดำตอนวาร์ป
+local Players = game:GetService("Players")
+local ReplicatedStorage = game:GetService("ReplicatedStorage")
+local TweenService = game:GetService("TweenService")
+
+local player = Players.LocalPlayer
+local remote = ReplicatedStorage:WaitForChild("QueueEvent")
+
+local gui = Instance.new("ScreenGui")
+gui.Name = "QueueUI"
+gui.ResetOnSpawn = false
+gui.IgnoreGuiInset = true
+gui.DisplayOrder = 20
+gui.Parent = player:WaitForChild("PlayerGui")
+
+local ACCENT = Color3.fromRGB(0, 220, 255)
+local BG = Color3.fromRGB(16, 18, 26)
+local GREEN = Color3.fromRGB(40, 190, 90)
+local RED = Color3.fromRGB(200, 50, 60)
+local GREY = Color3.fromRGB(45, 50, 66)
+
+local function round(inst, r)
+	local c = Instance.new("UICorner")
+	c.CornerRadius = UDim.new(0, r)
+	c.Parent = inst
+end
+
+local function stroke(inst, color, th)
+	local s = Instance.new("UIStroke")
+	s.Color = color
+	s.Thickness = th
+	s.Parent = inst
+end
+
+local function makeText(parent, props)
+	local l = Instance.new("TextLabel")
+	l.BackgroundTransparency = 1
+	l.Font = Enum.Font.GothamBold
+	l.TextColor3 = Color3.new(1, 1, 1)
+	l.TextScaled = true
+	for k, v in pairs(props) do
+		l[k] = v
+	end
+	l.Parent = parent
+	return l
+end
+
+local function makeButton(parent, props)
+	local b = Instance.new("TextButton")
+	b.Font = Enum.Font.GothamBold
+	b.TextColor3 = Color3.new(1, 1, 1)
+	b.TextScaled = true
+	for k, v in pairs(props) do
+		b[k] = v
+	end
+	b.Parent = parent
+	return b
+end
+
+-- ===== หน้าต่างสร้างปาร์ตี้ =====
+local create = Instance.new("Frame")
+create.AnchorPoint = Vector2.new(0.5, 0.5)
+create.Position = UDim2.fromScale(0.5, 0.5)
+create.Size = UDim2.fromOffset(300, 290)
+create.BackgroundColor3 = BG
+create.Visible = false
+create.Parent = gui
+round(create, 14)
+stroke(create, ACCENT, 2)
+
+makeText(create, {
+	Text = "สร้างปาร์ตี้",
+	Position = UDim2.fromOffset(16, 12),
+	Size = UDim2.new(1, -70, 0, 34),
+	TextXAlignment = Enum.TextXAlignment.Left,
+})
+
+local closeBtn = makeButton(create, {
+	Text = "X",
+	Position = UDim2.new(1, -42, 0, 10),
+	Size = UDim2.fromOffset(30, 30),
+	BackgroundColor3 = RED,
+})
+round(closeBtn, 8)
+
+makeText(create, {
+	Text = "จำนวนผู้เล่น",
+	Position = UDim2.fromOffset(23, 58),
+	Size = UDim2.new(1, -46, 0, 24),
+	TextXAlignment = Enum.TextXAlignment.Left,
+	TextColor3 = Color3.fromRGB(190, 200, 215),
+})
+
+local selectedSize = 1
+local friendsOnly = false
+local sizeButtons = {}
+
+local function paintSizes()
+	for i, b in ipairs(sizeButtons) do
+		if i == selectedSize then
+			b.BackgroundColor3 = ACCENT
+			b.TextColor3 = Color3.fromRGB(10, 10, 15)
+		else
+			b.BackgroundColor3 = GREY
+			b.TextColor3 = Color3.new(1, 1, 1)
+		end
+	end
+end
+
+for i = 1, 4 do
+	local b = makeButton(create, {
+		Text = tostring(i),
+		Position = UDim2.fromOffset(23 + (i - 1) * 66, 88),
+		Size = UDim2.fromOffset(56, 56),
+	})
+	round(b, 10)
+	b.MouseButton1Click:Connect(function()
+		selectedSize = i
+		paintSizes()
+	end)
+	sizeButtons[i] = b
+end
+paintSizes()
+
+local friendBox = makeButton(create, {
+	Text = "",
+	Position = UDim2.fromOffset(23, 164),
+	Size = UDim2.fromOffset(32, 32),
+	BackgroundColor3 = GREY,
+})
+round(friendBox, 8)
+stroke(friendBox, ACCENT, 1.5)
+
+makeText(create, {
+	Text = "เฉพาะเพื่อน",
+	Position = UDim2.fromOffset(66, 164),
+	Size = UDim2.new(1, -90, 0, 32),
+	TextXAlignment = Enum.TextXAlignment.Left,
+})
+
+friendBox.MouseButton1Click:Connect(function()
+	friendsOnly = not friendsOnly
+	friendBox.Text = friendsOnly and "✓" or ""
+	friendBox.BackgroundColor3 = friendsOnly and ACCENT or GREY
+	friendBox.TextColor3 = Color3.fromRGB(10, 10, 15)
+end)
+
+local createBtn = makeButton(create, {
+	Text = "สร้างเลย",
+	Position = UDim2.fromOffset(20, 224),
+	Size = UDim2.new(1, -40, 0, 52),
+	BackgroundColor3 = GREEN,
+})
+round(createBtn, 12)
+
+createBtn.MouseButton1Click:Connect(function()
+	create.Visible = false
+	remote:FireServer("Create", selectedSize, friendsOnly)
+end)
+closeBtn.MouseButton1Click:Connect(function()
+	create.Visible = false
+end)
+
+-- ===== สถานะปาร์ตี้ =====
+local status = Instance.new("Frame")
+status.AnchorPoint = Vector2.new(0.5, 0)
+status.Position = UDim2.fromScale(0.5, 0.08)
+status.Size = UDim2.fromOffset(300, 110)
+status.BackgroundTransparency = 1
+status.Visible = false
+status.Parent = gui
+
+local countLabel = makeText(status, {
+	Text = "",
+	Size = UDim2.new(1, 0, 0.6, 0),
+	TextStrokeTransparency = 0,
+})
+local secsLabel = makeText(status, {
+	Text = "",
+	Position = UDim2.new(0, 0, 0.6, 0),
+	Size = UDim2.new(1, 0, 0.4, 0),
+	TextStrokeTransparency = 0,
+	TextColor3 = ACCENT,
+})
+
+local leaveBtn = makeButton(gui, {
+	Text = "ออกจากปาร์ตี้",
+	AnchorPoint = Vector2.new(0.5, 1),
+	Position = UDim2.fromScale(0.5, 0.86),
+	Size = UDim2.fromOffset(190, 46),
+	BackgroundColor3 = RED,
+	Visible = false,
+})
+round(leaveBtn, 10)
+leaveBtn.MouseButton1Click:Connect(function()
+	remote:FireServer("Leave")
+end)
+
+-- ===== ข้อความแจ้งเตือน =====
+local toast = makeText(gui, {
+	Text = "",
+	AnchorPoint = Vector2.new(0.5, 0),
+	Position = UDim2.fromScale(0.5, 0.22),
+	Size = UDim2.fromOffset(340, 40),
+	BackgroundTransparency = 0.25,
+	BackgroundColor3 = BG,
+	Visible = false,
+})
+round(toast, 10)
+local toastId = 0
+local function showToast(msg)
+	toastId = toastId + 1
+	local id = toastId
+	toast.Text = tostring(msg)
+	toast.Visible = true
+	task.delay(2.5, function()
+		if id == toastId then
+			toast.Visible = false
+		end
+	end)
+end
+
+-- ===== จอดำตอนวาร์ป =====
+local fade = Instance.new("Frame")
+fade.Size = UDim2.fromScale(1, 1)
+fade.BackgroundColor3 = Color3.new(0, 0, 0)
+fade.BackgroundTransparency = 1
+fade.BorderSizePixel = 0
+fade.ZIndex = 100
+fade.Active = false
+fade.Parent = gui
+
+local fadeText = makeText(fade, {
+	Text = "กำลังวาร์ป...",
+	AnchorPoint = Vector2.new(0.5, 0.5),
+	Position = UDim2.fromScale(0.5, 0.5),
+	Size = UDim2.fromOffset(300, 50),
+	TextTransparency = 1,
+	ZIndex = 101,
+})
+
+local function fadeTo(t)
+	TweenService:Create(fade, TweenInfo.new(0.8), { BackgroundTransparency = t }):Play()
+	TweenService:Create(fadeText, TweenInfo.new(0.8), { TextTransparency = t }):Play()
+end
+
+-- ===== รับข้อความจากเซิร์ฟเวอร์ =====
+remote.OnClientEvent:Connect(function(kind, data)
+	if kind == "Prompt" then
+		create.Visible = true
+	elseif kind == "HidePrompt" then
+		create.Visible = false
+	elseif kind == "State" then
+		if data then
+			create.Visible = false
+			status.Visible = true
+			countLabel.Text = tostring(data.count) .. "/" .. tostring(data.size)
+			if data.status == "countdown" then
+				secsLabel.Text = tostring(data.secs) .. " วินาที"
+			elseif data.status == "teleporting" then
+				secsLabel.Text = "กำลังวาร์ป..."
+			else
+				secsLabel.Text = "รอผู้เล่น..."
+			end
+			leaveBtn.Visible = (data.status ~= "teleporting")
+		else
+			status.Visible = false
+			leaveBtn.Visible = false
+		end
+	elseif kind == "Notice" then
+		showToast(data)
+	elseif kind == "Teleporting" then
+		fadeTo(0)
+	elseif kind == "Arrived" then
+		task.wait(0.8)
+		fadeTo(1)
+	elseif kind == "Failed" then
+		fadeTo(1)
+		showToast("วาร์ปไม่สำเร็จ ลองใหม่อีกครั้ง")
+	end
+end)
+]]></ProtectedString>
+</Properties></Item>
+</Item>
+</Item>
+</roblox>
